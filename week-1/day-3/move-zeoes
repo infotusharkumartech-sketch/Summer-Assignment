@@ -1,0 +1,19 @@
+class Solution {
+    public void moveZeroes(int[] nums) {
+      List<Integer> zeroes=new ArrayList<>();
+        List<Integer> nonzeroes=new ArrayList<>();
+        for(int i=0;i<nums.length;i++){
+            if(nums[i]!=0){
+                nonzeroes.add(nums[i]);
+            }
+            else{
+                zeroes.add(nums[i]);
+            }
+        }
+        nonzeroes.addAll(zeroes);
+        for(int i=0;i<nums.length;i++){
+           nums[i]=nonzeroes.get(i);
+        }
+    } 
+}
+   
